@@ -175,6 +175,19 @@ body {
     transform: scale(1.04);
     border-color: #ff3c00;
 }
+
+@media (max-width: 768px) {
+
+    .video-wrapper {
+        flex-direction: column; /* empilha */
+        align-items: center;
+    }
+
+    .video-wrapper video {
+        max-width: 100%;
+    }
+
+}
 /* VIDEO */
 
 /* Cursos */
