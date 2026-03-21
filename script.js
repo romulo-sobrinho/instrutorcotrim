@@ -16,6 +16,12 @@ toggle.addEventListener("click", () => {
     menu.classList.toggle("active");
 });
 
+document.querySelectorAll(".menu a").forEach(link => {
+    link.addEventListener("click", () => {
+        menu.classList.remove("active");
+    });
+});
+
 
 // iniciar vídeo em 1 segundo
 const video = document.getElementById("videoAPH");
