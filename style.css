@@ -186,13 +186,32 @@ body {
     margin-bottom: 10px;
 }
 
+.bio {
+    font-size: 15px;
+    color: #ccc;
+    margin-bottom: 15px;
+}
+
+/* currículo */
 .curriculo {
-    margin-top: 15px;
     text-align: left;
+    font-size: 14px;
+    line-height: 1.5;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
 }
 
 .curriculo p {
-    margin-bottom: 8px;
+    margin-bottom: 6px;
+}
+
+/* separador */
+.linha {
+    height: 1px;
+    background: #222;
+    margin: 10px 0;
 }
 /* Instrutor */
 

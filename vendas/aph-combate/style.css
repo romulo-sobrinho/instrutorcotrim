@@ -160,29 +160,69 @@ body {
 }
 /* VIDEO */
 
+/* Instrutor */
 .instrutores-grid {
     display: grid;
-    grid-template-columns: repeat(auto-fit, minmax(250px,1fr));
-    gap: 20px;
+    grid-template-columns: repeat(auto-fit, minmax(300px,1fr));
+    gap: 25px;
 }
 
 .card-instrutor {
-    background: #111;
-    padding: 20px;
-    border-radius: 10px;
+    background: linear-gradient(145deg, #111, #0a0a0a);
+    padding: 25px;
+    border-radius: 12px;
     text-align: center;
     transition: 0.3s;
+    border: 1px solid #222;
 }
 
 .card-instrutor:hover {
-    transform: scale(1.05);
+    transform: translateY(-8px);
     border: 1px solid #ff3c00;
+}
+
+/* destaque cotrim */
+.card-instrutor.destaque {
+    border: 2px solid #ff3c00;
+    box-shadow: 0 0 25px rgba(255,60,0,0.2);
 }
 
 .card-instrutor img {
     width: 100%;
+    max-width: 280px;
+    margin: 0 auto 15px auto;
+    display: block;
     border-radius: 10px;
 }
+
+.card-instrutor h3 {
+    margin-bottom: 10px;
+}
+
+.bio {
+    font-size: 15px;
+    color: #ccc;
+    margin-bottom: 15px;
+}
+
+/* currículo */
+.curriculo {
+    text-align: left;
+    font-size: 14px;
+    line-height: 1.5;
+}
+
+.curriculo p {
+    margin-bottom: 6px;
+}
+
+/* separador */
+.linha {
+    height: 1px;
+    background: #222;
+    margin: 10px 0;
+}
+/* Instrutor */
 
 
 /* Benefícios */
