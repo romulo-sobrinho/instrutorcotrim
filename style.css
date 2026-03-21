@@ -230,6 +230,35 @@ body {
     border: 1px solid #ff3c00;
     background: #1a1a1a;
 }
+
+.card.disabled {
+    background: #2a2a2a;
+    color: #888;
+    cursor: not-allowed;
+    position: relative;
+    border: 1px dashed #444;
+}
+
+.card.disabled:hover {
+    transform: none;
+    border: 1px dashed #444;
+    background: #2a2a2a;
+}
+
+/* etiqueta "EM BREVE" */
+.card.disabled::after {
+    content: "EM BREVE";
+    position: absolute;
+    top: 10px;
+    right: 10px;
+
+    background: #ff3c00;
+    color: #fff;
+    font-size: 10px;
+    padding: 3px 8px;
+    border-radius: 4px;
+    font-weight: bold;
+}
 /* Cursos */
 
 /* Diferenciais */
